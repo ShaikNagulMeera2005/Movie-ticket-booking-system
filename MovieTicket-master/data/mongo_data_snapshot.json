@@ -1,0 +1,684 @@
+{
+  "database": "MovieTicketDB",
+  "lastSync": "2026-11-24T18:13:08.528Z",
+  "moviesCount": 20,
+  "movies": [
+    {
+      "_id": "6b030af07268c74ef5203ea4",
+      "title": "Spider-Man: Brand New Day",
+      "seededAt": "2026-11-22T15:32:00.125Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203ea5",
+      "title": "The Odyssey",
+      "seededAt": "2026-11-22T15:32:00.167Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203ea6",
+      "title": "Toy Story 5",
+      "seededAt": "2026-11-22T15:32:00.168Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203ea7",
+      "title": "The Super Mario Galaxy Movie",
+      "seededAt": "2026-11-22T15:32:00.169Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203ea8",
+      "title": "Michael",
+      "seededAt": "2026-11-22T15:32:00.170Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203ea9",
+      "title": "Project Hail Mary",
+      "seededAt": "2026-11-22T15:32:00.171Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203eaa",
+      "title": "Supergirl: Woman of Tomorrow",
+      "seededAt": "2026-11-22T15:32:00.172Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203eab",
+      "title": "Border 2",
+      "seededAt": "2026-11-22T15:32:00.173Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203eac",
+      "title": "Bhooth Bangla",
+      "seededAt": "2026-11-22T15:32:00.174Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203ead",
+      "title": "Dhurandhar: The Revenge",
+      "seededAt": "2026-11-22T15:32:00.176Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203eae",
+      "title": "Mirzapur: The Movie",
+      "seededAt": "2026-11-22T15:32:00.177Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203eaf",
+      "title": "Drishyam: The Conclusion",
+      "seededAt": "2026-11-22T15:32:00.178Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203eb0",
+      "title": "The RajaSaab",
+      "seededAt": "2026-11-22T15:32:00.179Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203eb1",
+      "title": "Peddi",
+      "seededAt": "2026-11-22T15:32:00.180Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203eb2",
+      "title": "Mana Shankara Vara Prasad Garu",
+      "seededAt": "2026-11-22T15:32:00.181Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203eb3",
+      "title": "Irumudi",
+      "seededAt": "2026-11-22T15:32:00.181Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203eb4",
+      "title": "The Paradise",
+      "seededAt": "2026-11-22T15:32:00.182Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203eb5",
+      "title": "Ustaad Bhagat Singh",
+      "seededAt": "2026-11-22T15:32:00.183Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203eb6",
+      "title": "Ranabaali",
+      "seededAt": "2026-11-22T15:32:00.183Z"
+    },
+    {
+      "_id": "6b030af07268c74ef5203eb7",
+      "title": "Anaganaga Oka Raju",
+      "seededAt": "2026-11-22T15:32:00.184Z"
+    }
+  ],
+  "showsCount": 601,
+  "sampleShows": [
+    {
+      "_id": "6b059da36f29234aa3afd947",
+      "movie": "Anaganaga Oka Raju",
+      "date": "Sat Nov 28 2026",
+      "time": "09:30 PM",
+      "showTimestamp": "2026-11-28T16:00:00.000Z",
+      "status": "active",
+      "isExpired": false,
+      "totalBookings": 0,
+      "totalSeatsBooked": 0,
+      "createdAt": "2026-11-24T14:22:27.420Z"
+    },
+    {
+      "_id": "6b059da36f29234aa3afd946",
+      "movie": "Anaganaga Oka Raju",
+      "date": "Sat Nov 28 2026",
+      "time": "06:30 PM",
+      "showTimestamp": "2026-11-28T13:00:00.000Z",
+      "status": "active",
+      "isExpired": false,
+      "totalBookings": 0,
+      "totalSeatsBooked": 0,
+      "createdAt": "2026-11-24T14:22:27.416Z"
+    },
+    {
+      "_id": "6b059da36f29234aa3afd945",
+      "movie": "Anaganaga Oka Raju",
+      "date": "Sat Nov 28 2026",
+      "time": "03:30 PM",
+      "showTimestamp": "2026-11-28T10:00:00.000Z",
+      "status": "active",
+      "isExpired": false,
+      "totalBookings": 0,
+      "totalSeatsBooked": 0,
+      "createdAt": "2026-11-24T14:22:27.411Z"
+    },
+    {
+      "_id": "6b059da36f29234aa3afd944",
+      "movie": "Anaganaga Oka Raju",
+      "date": "Sat Nov 28 2026",
+      "time": "12:30 PM",
+      "showTimestamp": "2026-11-28T07:00:00.000Z",
+      "status": "active",
+      "isExpired": false,
+      "totalBookings": 0,
+      "totalSeatsBooked": 0,
+      "createdAt": "2026-11-24T14:22:27.405Z"
+    },
+    {
+      "_id": "6b059da36f29234aa3afd943",
+      "movie": "Anaganaga Oka Raju",
+      "date": "Sat Nov 28 2026",
+      "time": "09:30 AM",
+      "showTimestamp": "2026-11-28T04:00:00.000Z",
+      "status": "active",
+      "isExpired": false,
+      "totalBookings": 0,
+      "totalSeatsBooked": 0,
+      "createdAt": "2026-11-24T14:22:27.403Z"
+    },
+    {
+      "_id": "6b059da36f29234aa3afd942",
+      "movie": "Ranabaali",
+      "date": "Sat Nov 28 2026",
+      "time": "09:30 PM",
+      "showTimestamp": "2026-11-28T16:00:00.000Z",
+      "status": "active",
+      "isExpired": false,
+      "totalBookings": 0,
+      "totalSeatsBooked": 0,
+      "createdAt": "2026-11-24T14:22:27.355Z"
+    },
+    {
+      "_id": "6b059da36f29234aa3afd941",
+      "movie": "Ranabaali",
+      "date": "Sat Nov 28 2026",
+      "time": "06:30 PM",
+      "showTimestamp": "2026-11-28T13:00:00.000Z",
+      "status": "active",
+      "isExpired": false,
+      "totalBookings": 0,
+      "totalSeatsBooked": 0,
+      "createdAt": "2026-11-24T14:22:27.352Z"
+    },
+    {
+      "_id": "6b059da36f29234aa3afd940",
+      "movie": "Ranabaali",
+      "date": "Sat Nov 28 2026",
+      "time": "03:30 PM",
+      "showTimestamp": "2026-11-28T10:00:00.000Z",
+      "status": "active",
+      "isExpired": false,
+      "totalBookings": 0,
+      "totalSeatsBooked": 0,
+      "createdAt": "2026-11-24T14:22:27.348Z"
+    },
+    {
+      "_id": "6b059da36f29234aa3afd93f",
+      "movie": "Ranabaali",
+      "date": "Sat Nov 28 2026",
+      "time": "12:30 PM",
+      "showTimestamp": "2026-11-28T07:00:00.000Z",
+      "status": "active",
+      "isExpired": false,
+      "totalBookings": 0,
+      "totalSeatsBooked": 0,
+      "createdAt": "2026-11-24T14:22:27.346Z"
+    },
+    {
+      "_id": "6b059da36f29234aa3afd93e",
+      "movie": "Ranabaali",
+      "date": "Sat Nov 28 2026",
+      "time": "09:30 AM",
+      "showTimestamp": "2026-11-28T04:00:00.000Z",
+      "status": "active",
+      "isExpired": false,
+      "totalBookings": 0,
+      "totalSeatsBooked": 0,
+      "createdAt": "2026-11-24T14:22:27.339Z"
+    }
+  ],
+  "bookingsCount": 1807,
+  "sampleBookings": [
+    {
+      "_id": "6b05d3a501d1f7274ae63389",
+      "movie": "The Odyssey",
+      "lang": "English",
+      "date": "Wed, 25 Nov 2026",
+      "time": "09:30 AM",
+      "name": "Nagul Verified",
+      "seats": [
+        "F4",
+        "F5"
+      ],
+      "totalSeats": 2,
+      "price": "Rs. 560",
+      "showStatus": "active",
+      "bookedAt": "2026-11-24T18:12:53.684Z"
+    },
+    {
+      "_id": "6b05d1ed01d1f7274ae63386",
+      "movie": "Spider-Man: Brand New Day",
+      "lang": "Telugu",
+      "date": "Thu Nov 26 2026",
+      "time": "06:30 PM",
+      "name": "Nagul",
+      "seats": [
+        "E4",
+        "E5"
+      ],
+      "totalSeats": 2,
+      "price": "Rs. 600",
+      "showStatus": "active",
+      "bookedAt": "2026-11-24T18:05:33.426Z"
+    },
+    {
+      "_id": "6b05d10ffc541f912c62218d",
+      "movie": "The Odyssey",
+      "lang": "English",
+      "date": "Wed, 25 Nov 2026",
+      "time": "07:15 PM",
+      "name": "Nagul",
+      "seats": [
+        "H6",
+        "H7"
+      ],
+      "totalSeats": 2,
+      "price": "₹882",
+      "showStatus": "active",
+      "bookedAt": "2026-11-24T18:01:51.084Z"
+    },
+    {
+      "_id": "6b05cf16fc541f912c62218a",
+      "movie": "S.S. Rajamouli's VARANASI",
+      "lang": "Telugu",
+      "date": "Thu Nov 26 2026",
+      "time": "06:30 PM",
+      "name": "Nagul Live Booking",
+      "seats": [
+        "C1",
+        "C2"
+      ],
+      "totalSeats": 2,
+      "price": "Rs. 740",
+      "showStatus": "active",
+      "bookedAt": "2026-11-24T17:53:26.700Z"
+    },
+    {
+      "_id": "6b03b76696579d45b12c93c5",
+      "movie": "Spider-Man: Brand New Day",
+      "lang": "English",
+      "date": "Mon Nov 23 2026",
+      "time": "03:30 PM",
+      "name": "NagulTest",
+      "seats": [
+        "H5",
+        "H6"
+      ],
+      "totalSeats": 2,
+      "price": "Rs. 960",
+      "showStatus": "active",
+      "showTimestamp": "2026-11-23T10:00:00.000Z",
+      "bookedAt": "2026-11-23T03:47:50.576Z"
+    },
+    {
+      "_id": "6b030af07268c74ef52045c1",
+      "movie": "Spider-Man: Brand New Day",
+      "lang": "Telugu",
+      "date": "Thu Nov 12 2026",
+      "time": "10:15",
+      "name": "varanasi",
+      "seats": [
+        "B6"
+      ],
+      "seededAt": "2026-11-22T15:32:00.943Z"
+    },
+    {
+      "_id": "6b030af07268c74ef52045c0",
+      "movie": "Spider-Man: Brand New Day",
+      "lang": "Telugu",
+      "date": "Thu Oct 29 2026",
+      "time": "18:00",
+      "name": "Nagul",
+      "seats": [
+        "E4",
+        "E5"
+      ],
+      "seededAt": "2026-11-22T15:32:00.943Z"
+    },
+    {
+      "_id": "6b030af07268c74ef52045bf",
+      "movie": "Anaganaga Oka Raju",
+      "lang": "Telugu",
+      "date": "Sun Nov 01 2026",
+      "time": "23:00",
+      "name": "<AutoFillBot>",
+      "seats": [
+        "A8",
+        "C4",
+        "B1",
+        "E2",
+        "B2"
+      ],
+      "seededAt": "2026-11-22T15:32:00.941Z"
+    },
+    {
+      "_id": "6b030af07268c74ef52045be",
+      "movie": "Anaganaga Oka Raju",
+      "lang": "Telugu",
+      "date": "Sun Nov 01 2026",
+      "time": "20:00",
+      "name": "<AutoFillBot>",
+      "seats": [
+        "C7",
+        "C6",
+        "A4",
+        "F2",
+        "E8"
+      ],
+      "seededAt": "2026-11-22T15:32:00.941Z"
+    },
+    {
+      "_id": "6b030af07268c74ef52045bd",
+      "movie": "Anaganaga Oka Raju",
+      "lang": "Telugu",
+      "date": "Sun Nov 01 2026",
+      "time": "16:45",
+      "name": "<AutoFillBot>",
+      "seats": [
+        "D10",
+        "B8",
+        "B9",
+        "C6",
+        "D1"
+      ],
+      "seededAt": "2026-11-22T15:32:00.941Z"
+    }
+  ],
+  "userBookingsCount": 10,
+  "userTicketBookings": [
+    {
+      "_id": "6b05d3a501d1f7274ae63387",
+      "bookingId": "TKT-VERIFY-FINAL",
+      "userName": "Nagul Verified",
+      "userEmail": "nagul.verified@cinema.com",
+      "userPhone": "+91 98480 11223",
+      "city": "Guntur",
+      "theater": "PVR Cinemas: Brodipet, Guntur",
+      "screen": "Audi 01 (IMAX 4K Laser)",
+      "movie": "The Odyssey",
+      "language": "English",
+      "format": "IMAX 2D",
+      "showDate": "Wed, 25 Nov 2026",
+      "showTime": "09:30 AM",
+      "seats": [
+        "F4",
+        "F5"
+      ],
+      "seatCount": 2,
+      "seatCategory": "PREMIUM RECLINER",
+      "ticketPrice": 240,
+      "convenienceFee": 40,
+      "totalAmount": "Rs. 560",
+      "paymentMethod": "UPI (Google Pay)",
+      "paymentStatus": "PAID - SUCCESS",
+      "bookingStatus": "CONFIRMED",
+      "bookedAt": "2026-11-24T18:12:53.684Z",
+      "ticketQrCode": "TKT:Nagul Verified|The Odyssey|Wed, 25 Nov 2026 09:30 AM|Seats:F4,F5|Guntur"
+    },
+    {
+      "_id": "6b05d1ed01d1f7274ae63384",
+      "bookingId": "TKT-NORM-001",
+      "userName": "Nagul",
+      "userEmail": "nagul.cinema@gmail.com",
+      "userPhone": "+91 98480 12345",
+      "city": "Guntur",
+      "theater": "PVR Cinemas: Brodipet, Guntur",
+      "screen": "Audi 01 (IMAX 4K Laser)",
+      "movie": "Spider-Man: Brand New Day",
+      "language": "Telugu",
+      "format": "IMAX 3D",
+      "showDate": "Thu Nov 26 2026",
+      "showTime": "06:30 PM",
+      "seats": [
+        "E4",
+        "E5"
+      ],
+      "seatCount": 2,
+      "seatCategory": "VIP PREMIERE RECLINER",
+      "ticketPrice": 240,
+      "convenienceFee": 40,
+      "totalAmount": "Rs. 600",
+      "paymentMethod": "UPI (Google Pay)",
+      "paymentStatus": "PAID - SUCCESS",
+      "bookingStatus": "CONFIRMED",
+      "bookedAt": "2026-11-24T18:05:33.426Z",
+      "ticketQrCode": "TKT:Nagul|Spider-Man: Brand New Day|Thu Nov 26 2026 06:30 PM|Seats:E4,E5|Guntur"
+    },
+    {
+      "_id": "6b05d1c738fa0e3b7e3682d8",
+      "bookingId": "TKT-VAR-2026-1028",
+      "userName": "Ananya Rao",
+      "userEmail": "ananya.rao@gmail.com",
+      "userPhone": "+91 99890 44556",
+      "city": "Bengaluru",
+      "theater": "PVR Forum Mall: Koramangala, Bengaluru",
+      "screen": "Audi 01 - IMAX 3D",
+      "movie": "S.S. Rajamouli's VARANASI",
+      "language": "Telugu",
+      "format": "IMAX 70mm 4K Laser",
+      "showDate": "Sun Nov 29 2026",
+      "showTime": "04:30 PM",
+      "seats": [
+        "E10",
+        "E11"
+      ],
+      "seatCount": 2,
+      "seatCategory": "PREMIUM RECLINER",
+      "ticketPrice": 450,
+      "convenienceFee": 60,
+      "totalAmount": "Rs. 960",
+      "paymentMethod": "Credit Card (HDFC)",
+      "paymentStatus": "PAID - SUCCESS",
+      "bookingStatus": "CONFIRMED",
+      "bookedAt": "2026-11-22T18:04:55.086Z",
+      "ticketQrCode": "TKT:Ananya Rao|VARANASI|Sun Nov 29 2026 04:30 PM|Seats:E10,E11|Bengaluru"
+    },
+    {
+      "_id": "6b05d1c738fa0e3b7e3682d7",
+      "bookingId": "TKT-RAJ-2026-1027",
+      "userName": "Venkatesh Prasad",
+      "userEmail": "venkat.prasad@gmail.com",
+      "userPhone": "+91 94900 11223",
+      "city": "Guntur",
+      "theater": "PVR Cinemas: Brodipet, Guntur",
+      "screen": "Audi 02 (4K Laser)",
+      "movie": "The RajaSaab",
+      "language": "Telugu",
+      "format": "Standard 2D",
+      "showDate": "Sat Nov 28 2026",
+      "showTime": "02:00 PM",
+      "seats": [
+        "B3",
+        "B4",
+        "B5"
+      ],
+      "seatCount": 3,
+      "seatCategory": "EXECUTIVE",
+      "ticketPrice": 200,
+      "convenienceFee": 40,
+      "totalAmount": "Rs. 640",
+      "paymentMethod": "UPI (PhonePe)",
+      "paymentStatus": "PAID - SUCCESS",
+      "bookingStatus": "CONFIRMED",
+      "bookedAt": "2026-11-23T02:04:55.086Z",
+      "ticketQrCode": "TKT:Venkat|The RajaSaab|Sat Nov 28 2026 02:00 PM|Seats:B3,B4,B5|Guntur"
+    },
+    {
+      "_id": "6b05d1c738fa0e3b7e3682d6",
+      "bookingId": "TKT-DRS-2026-1026",
+      "userName": "Priya Sharma",
+      "userEmail": "priya.sharma99@gmail.com",
+      "userPhone": "+91 98200 88771",
+      "city": "Hyderabad",
+      "theater": "AMB Cinemas: Gachibowli, Hyderabad",
+      "screen": "Screen 2 - Laser 4K",
+      "movie": "Drishyam: The Conclusion",
+      "language": "Hindi",
+      "format": "4K Laser",
+      "showDate": "Fri Nov 27 2026",
+      "showTime": "07:15 PM",
+      "seats": [
+        "G11",
+        "G12"
+      ],
+      "seatCount": 2,
+      "seatCategory": "VIP GOLD",
+      "ticketPrice": 280,
+      "convenienceFee": 40,
+      "totalAmount": "Rs. 600",
+      "paymentMethod": "Google Pay",
+      "paymentStatus": "PAID - SUCCESS",
+      "bookingStatus": "CONFIRMED",
+      "bookedAt": "2026-11-23T12:04:55.086Z",
+      "ticketQrCode": "TKT:Priya Sharma|Drishyam: The Conclusion|Fri Nov 27 2026 07:15 PM|Seats:G11,G12|Hyderabad"
+    },
+    {
+      "_id": "6b05d1c738fa0e3b7e3682d5",
+      "bookingId": "TKT-BDR-2026-1025",
+      "userName": "Sai Kiran",
+      "userEmail": "saikiran.hyd@gmail.com",
+      "userPhone": "+91 97001 99221",
+      "city": "Hyderabad",
+      "theater": "Prasad's Multiplex: Necklace Road, Hyderabad",
+      "screen": "PCX Large Screen (Dolby Atmos)",
+      "movie": "Border 2",
+      "language": "Hindi",
+      "format": "Standard 4K",
+      "showDate": "Sun Nov 29 2026",
+      "showTime": "10:30 AM",
+      "seats": [
+        "C5",
+        "C6"
+      ],
+      "seatCount": 2,
+      "seatCategory": "PLATINUM BALCONY",
+      "ticketPrice": 250,
+      "convenienceFee": 40,
+      "totalAmount": "Rs. 540",
+      "paymentMethod": "Paytm UPI",
+      "paymentStatus": "PAID - SUCCESS",
+      "bookingStatus": "CONFIRMED",
+      "bookedAt": "2026-11-23T22:04:55.086Z",
+      "ticketQrCode": "TKT:Sai Kiran|Border 2|Sun Nov 29 2026 10:30 AM|Seats:C5,C6|Hyderabad"
+    },
+    {
+      "_id": "6b05d1c738fa0e3b7e3682d4",
+      "bookingId": "TKT-PSH-2026-1024",
+      "userName": "Ravi Teja Varma",
+      "userEmail": "raviteja.v@outlook.com",
+      "userPhone": "+91 98660 33445",
+      "city": "Vijayawada",
+      "theater": "PVR Ripples Mall, Vijayawada",
+      "screen": "Screen 1 - 4K Atmos",
+      "movie": "Pushpa 2: The Rule",
+      "language": "Telugu",
+      "format": "4K Dolby Atmos",
+      "showDate": "Sat Nov 28 2026",
+      "showTime": "06:00 PM",
+      "seats": [
+        "D4",
+        "D5",
+        "D6",
+        "D7"
+      ],
+      "seatCount": 4,
+      "seatCategory": "ROYAL CLUB",
+      "ticketPrice": 280,
+      "convenienceFee": 80,
+      "totalAmount": "Rs. 1,200",
+      "paymentMethod": "NetBanking (HDFC)",
+      "paymentStatus": "PAID - SUCCESS",
+      "bookingStatus": "CONFIRMED",
+      "bookedAt": "2026-11-24T06:04:55.086Z",
+      "ticketQrCode": "TKT:Ravi Teja|Pushpa 2: The Rule|Sat Nov 28 2026 06:00 PM|Seats:D4,D5,D6,D7|Vijayawada"
+    },
+    {
+      "_id": "6b05d1c738fa0e3b7e3682d3",
+      "bookingId": "TKT-TOY-2026-1023",
+      "userName": "Kavya Reddy",
+      "userEmail": "kavya.reddy@yahoo.com",
+      "userPhone": "+91 94401 77889",
+      "city": "Guntur",
+      "theater": "INOX: Arundalpet, Guntur",
+      "screen": "Audi 03 (4K Dolby 7.1)",
+      "movie": "Toy Story 5",
+      "language": "English",
+      "format": "3D Digital",
+      "showDate": "Fri Nov 27 2026",
+      "showTime": "09:45 PM",
+      "seats": [
+        "F8",
+        "F9",
+        "F10"
+      ],
+      "seatCount": 3,
+      "seatCategory": "PREMIUM RECLINER",
+      "ticketPrice": 220,
+      "convenienceFee": 50,
+      "totalAmount": "Rs. 710",
+      "paymentMethod": "PhonePe UPI",
+      "paymentStatus": "PAID - SUCCESS",
+      "bookingStatus": "CONFIRMED",
+      "bookedAt": "2026-11-24T13:04:55.086Z",
+      "ticketQrCode": "TKT:Kavya Reddy|Toy Story 5|Fri Nov 27 2026 09:45 PM|Seats:F8,F9,F10|Guntur"
+    },
+    {
+      "_id": "6b05d1c738fa0e3b7e3682d2",
+      "bookingId": "TKT-ODY-2026-1022",
+      "userName": "NagulTest",
+      "userEmail": "nagul.test@gmail.com",
+      "userPhone": "+91 98480 54321",
+      "city": "Guntur",
+      "theater": "Cinepolis: Lakshmipuram, Guntur",
+      "screen": "Audi 02 (Dolby Atmos)",
+      "movie": "The Odyssey",
+      "language": "English",
+      "format": "IMAX 2D",
+      "showDate": "Mon Nov 23 2026",
+      "showTime": "03:30 PM",
+      "seats": [
+        "H5",
+        "H6"
+      ],
+      "seatCount": 2,
+      "seatCategory": "EXECUTIVE CLASS",
+      "ticketPrice": 240,
+      "convenienceFee": 30,
+      "totalAmount": "Rs. 510",
+      "paymentMethod": "Credit Card (Visa)",
+      "paymentStatus": "PAID - SUCCESS",
+      "bookingStatus": "CONFIRMED",
+      "bookedAt": "2026-11-24T00:04:55.086Z",
+      "ticketQrCode": "TKT:NagulTest|The Odyssey|Mon Nov 23 2026 03:30 PM|Seats:H5,H6|Guntur"
+    },
+    {
+      "_id": "6b05d1c738fa0e3b7e3682d1",
+      "bookingId": "TKT-SPD-2026-1021",
+      "userName": "Nagul",
+      "userEmail": "nagul.cinema@gmail.com",
+      "userPhone": "+91 98480 12345",
+      "city": "Guntur",
+      "theater": "PVR Cinemas: Brodipet, Guntur",
+      "screen": "Audi 01 (IMAX 4K Laser)",
+      "movie": "Spider-Man: Brand New Day",
+      "language": "Telugu",
+      "format": "IMAX 3D Laser",
+      "showDate": "Thu Nov 26 2026",
+      "showTime": "06:30 PM",
+      "seats": [
+        "E4",
+        "E5"
+      ],
+      "seatCount": 2,
+      "seatCategory": "VIP PREMIERE RECLINER",
+      "ticketPrice": 280,
+      "convenienceFee": 40,
+      "totalAmount": "Rs. 600",
+      "paymentMethod": "UPI (Google Pay)",
+      "paymentStatus": "PAID - SUCCESS",
+      "bookingStatus": "CONFIRMED",
+      "bookedAt": "2026-11-24T16:04:55.086Z",
+      "ticketQrCode": "TKT:Nagul|Spider-Man: Brand New Day|Thu Nov 26 2026 06:30 PM|Seats:E4,E5|Guntur"
+    }
+  ]
+}

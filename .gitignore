@@ -1,0 +1,14 @@
+# Compiled Java & Python cache
+*.class
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs & secrets
+out.log
+APIKEY
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Digital Ticket &bull; Gate Verification Pass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0A0E17;
+      --card-bg: #121826;
+      --primary: #E11D48;
+      --accent: #6366F1;
+      --text: #F8FAFC;
+      --text-dim: #94A3B8;
+      --border: rgba(255, 255, 255, 0.1);
+      --success: #10B981;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 16px;
+      position: relative;
+      overflow-x: hidden;
+    }
+    .ambient-glow {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 500px;
+      height: 250px;
+      background: radial-gradient(circle, rgba(225, 29, 72, 0.25) 0%, rgba(99, 102, 241, 0.15) 50%, rgba(10, 14, 23, 0) 80%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .ticket-wrapper {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 440px;
+      margin: 10px auto 30px auto;
+    }
+    .verified-banner {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #6EE7B7;
+      border-radius: 50px;
+      padding: 8px 16px;
+      font-size: 12px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 16px rgba(16, 185, 129, 0.2);
+    }
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10B981;
+      box-shadow: 0 0 10px #10B981;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.85); } }
+
+    /* Pass Boarding Card */
+    .boarding-pass-card {
+      background: #FFFFFF;
+      color: #0F172A;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .pass-header {
+      background: linear-gradient(135deg, #0F172A, #1E293B);
+      color: #FFFFFF;
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand-title {
+      font-size: 15px;
+      font-weight: 900;
+      letter-spacing: -0.3px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .audi-pill {
+      background: rgba(225, 29, 72, 0.2);
+      border: 1px solid rgba(225, 29, 72, 0.5);
+      color: #FDA4AF;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+    }
+    .pass-body {
+      padding: 22px;
+    }
+    .movie-headline {
+      font-size: 20px;
+      font-weight: 900;
+      color: #0F172A;
+      line-height: 1.25;
+      margin-bottom: 6px;
+    }
+    .theater-name {
+      font-size: 13px;
+      font-weight: 600;
+      color: #4F46E5;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-bottom: 16px;
+    }
+    .details-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+    }
+    .detail-item {
+      display: flex;
+      flex-direction: column;
+    }
+    .detail-lbl {
+      font-size: 11px;
+      font-weight: 700;
+      color: #64748B;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+    .detail-val {
+      font-size: 14px;
+      font-weight: 800;
+      color: #0F172A;
+      margin-top: 2px;
+    }
+    .seats-badge-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+    .seat-badge {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #059669;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+
+    /* Perforated Divider */
+    .tear-divider {
+      position: relative;
+      height: 20px;
+      background: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .tear-divider::before {
+      content: '';
+      position: absolute;
+      left: -12px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--bg);
+    }
+    .tear-divider::after {
+      content: '';
+      position: absolute;
+      right: -12px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--bg);
+    }
+    .tear-line {
+      width: 90%;
+      border-top: 2px dashed #CBD5E1;
+    }
+
+    /* Barcode and Security Stub */
+    .stub-footer {
+      padding: 18px 22px 22px 22px;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .barcode-lines {
+      width: 80%;
+      height: 38px;
+      background: repeating-linear-gradient(90deg,
+        #0F172A 0px, #0F172A 3px,
+        transparent 3px, transparent 6px,
+        #0F172A 6px, #0F172A 8px,
+        transparent 8px, transparent 12px,
+        #0F172A 12px, #0F172A 16px,
+        transparent 16px, transparent 18px,
+        #0F172A 18px, #0F172A 22px,
+        transparent 22px, transparent 25px
+      );
+      margin: 10px auto 6px auto;
+    }
+    .ref-code {
+      font-family: monospace;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #475569;
+    }
+    .admit-status {
+      font-size: 11.5px;
+      color: #10B981;
+      font-weight: 800;
+      margin-top: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .btn-action-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 100%;
+      margin-top: 20px;
+    }
+    .btn-act {
+      width: 100%;
+      height: 48px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 800;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.2s;
+    }
+    .btn-act.primary {
+      background: linear-gradient(135deg, #E11D48, #BE123C);
+      color: #FFFFFF;
+      box-shadow: 0 6px 20px rgba(225, 29, 72, 0.4);
+    }
+    .btn-act.secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .btn-act:hover { transform: translateY(-1px); }
+  </style>
+</head>
+<body>
+  <div class="ambient-glow"></div>
+
+  <div class="ticket-wrapper">
+    <div class="verified-banner">
+      <span class="live-dot"></span>
+      <span>OFFICIAL DIGITAL PASS &bull; VERIFIED ACTIVE</span>
+    </div>
+
+    <div class="boarding-pass-card">
+      <div class="pass-header">
+        <div class="brand-title">
+          <span>🎟️</span>
+          <span>MovieTicket Gate Pass</span>
+        </div>
+        <div class="audi-pill" id="displayAudi">AUDI 1 &bull; IMAX LASER</div>
+      </div>
+
+      <div class="pass-body">
+        <div class="movie-headline" id="displayMovie">S.S. Rajamouli's VARANASI</div>
+        <div class="theater-name" id="displayTheater">
+          <span>📍</span>
+          <span id="displayTheaterName">Cine Square Multiplex, Guntur</span>
+        </div>
+
+        <div class="details-grid">
+          <div class="detail-item">
+            <span class="detail-lbl">Show Date</span>
+            <span class="detail-val" id="displayDate">Today</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-lbl">Show Time</span>
+            <span class="detail-val" id="displayTime" style="color: #4F46E5;">07:15 PM</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-lbl">Booked Seats</span>
+            <div class="seats-badge-row" id="displaySeatsContainer">
+              <span class="seat-badge">B4</span>
+              <span class="seat-badge">B5</span>
+            </div>
+          </div>
+          <div class="detail-item">
+            <span class="detail-lbl">Amount Paid</span>
+            <span class="detail-val" id="displayPrice" style="color: #059669;">₹500 (Verified)</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-lbl">Guest Name</span>
+            <span class="detail-val" id="displayName">Nagul</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-lbl">Booking Ref ID</span>
+            <span class="detail-val" id="displayRef" style="color: #D97706; font-family: monospace;">MT-84920</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tear-divider">
+        <div class="tear-line"></div>
+      </div>
+
+      <div class="stub-footer">
+        <div class="barcode-lines"></div>
+        <div class="ref-code" id="displayBarcodeText">MT-84920-VERIFIED</div>
+        <div class="admit-status">
+          <span>✓</span>
+          <span id="displayAdmitText">ADMIT 2 PERSONS &bull; GATE SCANNER OK</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="btn-action-row">
+      <button class="btn-act primary" onclick="window.print()">
+        <span>📥</span>
+        <span>Download &amp; Print Ticket Pass</span>
+      </button>
+      <button class="btn-act secondary" onclick="window.location.href='/'">
+        <span>🎬</span>
+        <span>Back to Cinema Booking</span>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // Parse URL Parameters
+    const params = new URLSearchParams(window.location.search);
+    const ref = params.get('ref') || params.get('ticket') || "MT-84920";
+    const movie = params.get('m') || params.get('movie') || "S.S. Rajamouli's VARANASI";
+    const seatsStr = params.get('seats') || params.get('s') || "B4, B5";
+    const time = params.get('time') || params.get('t') || "07:15 PM";
+    const date = params.get('date') || params.get('d') || "Today";
+    const theater = params.get('cinema') || params.get('theater') || params.get('c') || "Cine Square Multiplex, Guntur";
+    const price = params.get('total') || params.get('price') || params.get('p') || "₹500";
+    const guest = params.get('guest') || params.get('name') || params.get('u') || "Nagul";
+    const audi = params.get('audi') || "AUDI 1 &bull; IMAX LASER";
+
+    // Populate DOM Elements
+    document.getElementById("displayRef").innerText = ref;
+    document.getElementById("displayBarcodeText").innerText = `${ref}-VERIFIED`;
+    document.getElementById("displayMovie").innerText = movie;
+    document.getElementById("displayTime").innerText = time;
+    document.getElementById("displayDate").innerText = date;
+    document.getElementById("displayTheaterName").innerText = theater;
+    document.getElementById("displayName").innerText = guest;
+    document.getElementById("displayPrice").innerText = price.startsWith('₹') ? price : `₹${price}`;
+    document.getElementById("displayAudi").innerHTML = audi;
+
+    const seatsList = seatsStr.split(',').map(s => s.trim()).filter(Boolean);
+    const seatsContainer = document.getElementById("displaySeatsContainer");
+    seatsContainer.innerHTML = seatsList.map(s => `<span class="seat-badge">${s}</span>`).join("");
+
+    document.getElementById("displayAdmitText").innerText = `ADMIT ${seatsList.length || 1} PERSON(S) • GATE SCANNER OK`;
+  </script>
+</body>
+</html>
